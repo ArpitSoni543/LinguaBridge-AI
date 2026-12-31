@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#f7f8fc">
+  <meta name="description" content="Translate words and speech, take turns on one phone, and check quantities together in Hindi and English with LinguaBridge AI.">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; object-src 'none'; connect-src 'self' https://api.mymemory.translated.net; img-src 'self' data:; form-action 'none'; frame-src 'none'">
+  <title>LinguaBridge AI · Voice translator</title>
+  <link rel="icon" type="image/svg+xml" href="./assets/mark.svg">
+  <link rel="preload" as="font" type="font/woff" crossorigin href="./assets/dm-700Bold.woff">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header class="top"><div class="top-in">
+    <a class="brand" href="#translate"><img width="39" height="39" src="./assets/mark.svg" alt="">LinguaBridge <span>AI</span></a>
+    <nav id="nav" aria-label="Tools"></nav>
+    <div class="controls" id="controls"></div>
+  </div></header>
+  <main id="main">
+    <noscript>Enable JavaScript to translate. इस साइट के लिए जावास्क्रिप्ट चालू करें।</noscript>
+  </main>
+  <footer id="foot"></footer>
+  <dialog id="sheet" aria-labelledby="sheet-title"><div id="inside"></div></dialog>
+  <div class="toast" role="status" aria-live="polite" hidden id="toast"></div>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
